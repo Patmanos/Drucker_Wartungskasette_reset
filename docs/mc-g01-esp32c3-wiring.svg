@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="500" viewBox="0 0 900 500" role="img" aria-labelledby="title desc">
+  <title id="title">ESP32-C3 Super Mini to Canon MC-G01 chip wiring</title>
+  <desc id="desc">GND connects to cartridge contacts 1 and 2; GPIO 4 SDA to contact 3; GPIO 5 SCL to contact 4; 3V3 to contact 5. Add 10 kilo-ohm pull-ups from SDA and SCL to 3V3.</desc>
+  <rect width="900" height="500" fill="#f8fafc"/>
+  <text x="450" y="38" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#0f172a">ESP32-C3 Super Mini → Canon MC-G01 (416RT)</text>
+
+  <rect x="40" y="65" width="330" height="335" rx="16" fill="#e0f2fe" stroke="#0284c7" stroke-width="2"/>
+  <text x="205" y="98" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#0c4a6e">ESP32-C3 Super Mini</text>
+
+  <rect x="530" y="65" width="330" height="335" rx="16" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+  <text x="695" y="98" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#14532d">MC-G01 chip contacts</text>
+  <text x="695" y="121" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#166534">viewed from the gold-contact side, left to right</text>
+
+  <g font-family="Arial, sans-serif" font-size="17" fill="#0f172a">
+    <text x="75" y="165">GND</text>
+    <text x="75" y="225">GPIO 4 (SDA)</text>
+    <text x="75" y="285">GPIO 5 (SCL)</text>
+    <text x="75" y="345">3V3</text>
+  </g>
+
+  <g stroke="#334155" stroke-width="3" fill="none">
+    <path d="M175 159 H430 V148 H560"/>
+    <path d="M430 159 V178 H560"/>
+    <path d="M205 219 H560"/>
+    <path d="M205 279 H560"/>
+    <path d="M150 339 H560"/>
+  </g>
+
+  <g fill="#fff" stroke="#15803d" stroke-width="2">
+    <circle cx="580" cy="148" r="18"/>
+    <circle cx="580" cy="178" r="18"/>
+    <circle cx="580" cy="219" r="18"/>
+    <circle cx="580" cy="279" r="18"/>
+    <circle cx="580" cy="339" r="18"/>
+  </g>
+  <g font-family="Arial, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#14532d">
+    <text x="580" y="153">1</text>
+    <text x="580" y="183">2</text>
+    <text x="580" y="224">3</text>
+    <text x="580" y="284">4</text>
+    <text x="580" y="344">5</text>
+  </g>
+
+  <g font-family="Arial, sans-serif" font-size="16" fill="#0f172a">
+    <text x="615" y="154">GND (IC pin 4)</text>
+    <text x="615" y="184">GND (IC pin 4)</text>
+    <text x="615" y="225">SDA (IC pin 5)</text>
+    <text x="615" y="285">SCL (IC pin 6)</text>
+    <text x="615" y="345">3.3 V / VCC (IC pin 8)</text>
+  </g>
+
+  <rect x="100" y="420" width="700" height="55" rx="10" fill="#fff7ed" stroke="#f97316" stroke-width="1.5"/>
+  <text x="450" y="444" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#9a3412">Pull-ups: 10 kΩ from SDA (GPIO 4) to 3V3, and 10 kΩ from SCL (GPIO 5) to 3V3.</text>
+  <text x="450" y="465" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#9a3412">Never apply 5 V. Disconnect the chip from the printer before wiring.</text>
+</svg>

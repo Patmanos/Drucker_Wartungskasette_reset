@@ -6,17 +6,23 @@ a 16-Kbit I2C EEPROM (2048 bytes).
 
 ## Contact wiring
 
-The supplied board photo numbers the five contacts left to right. The reported
-continuity measurements identify contact 3 as IC pin 5 (SDA), contact 4 as IC
-pin 6 (SCL), and contact 5 as IC pin 8 (VCC). Contact 3 is therefore connected,
-not unused. Before wiring, establish which of contacts 1 or 2 connects to IC
-pin 4 (GND); do not guess the ground connection.
+Viewed from the gold-contact side, with contacts numbered left to right, the
+confirmed wiring is:
 
-Once GND is confirmed, connect contact 3 to GPIO 4 (SDA), contact 4 to GPIO 5
-(SCL), contact 5 to 3V3, and the confirmed GND contact to ESP32 GND. Use two
-10 kOhm pull-up resistors, one from SDA to 3.3 V and one from SCL to 3.3 V.
-Never apply 5 V. Keep the cartridge chip disconnected from the printer while
-it is connected to the ESP32.
+| ESP32-C3 Super Mini | EEPROM signal | Cartridge contact | IC pin |
+| --- | --- | --- | --- |
+| GND | GND | 1 and 2 | 4 |
+| GPIO 4 | SDA | 3 | 5 |
+| GPIO 5 | SCL | 4 | 6 |
+| 3V3 | VCC | 5 | 8 |
+
+The diagram shows the same mapping:
+
+![ESP32-C3 Super Mini to Canon MC-G01 wiring](docs/mc-g01-esp32c3-wiring.svg)
+
+Use two 10 kOhm pull-up resistors: SDA to 3.3 V and SCL to 3.3 V. Never apply
+5 V. Disconnect the cartridge chip from the printer before wiring it to the
+ESP32.
 
 ## Save a local EEPROM backup
 
